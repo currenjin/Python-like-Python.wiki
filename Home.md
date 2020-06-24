@@ -7,6 +7,7 @@ input example:
 
 
 
+
 output example:
 
 `1 2`
