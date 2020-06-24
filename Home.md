@@ -2,16 +2,14 @@
 
 
 input example:
-
+<br>
 `5 3`
 <br>
-<br>
-<br>
-
 output example:
-
+&nbsp
 `1 2`
 ***
+\n
 이런 상황에서 파이썬에 익숙치가 않다면 아래처럼 나머지와 몫을 따로 구할거라고 예상이 돼요.
 
 `print(a//b, a%b)`
