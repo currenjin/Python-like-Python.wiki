@@ -12,7 +12,7 @@ output example:<br>
 `print(a//b, a%b)`<br><br>
 이런 방식으로 말이죠.<br><br><br><br><br>
 파이썬에서는 간단합니다!<br>
-div와 unpacking을 이용한다면 다음과 같이 작성할 수 있어요.<br>
+**div**와 **unpacking**을 이용한다면 다음과 같이 작성할 수 있어요.<br>
 `print( *divmmod(a,b) )`<br><br>
 output:<br>
 `1 2`<br><br><br>
