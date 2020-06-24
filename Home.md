@@ -20,10 +20,9 @@ output example:
 예를들어..
 
 `a = 5`
-
 `b = 3`
-
 `print(a//b, a%b)`
+
 이런 방식으로 말이죠.
 
  
