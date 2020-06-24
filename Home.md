@@ -4,24 +4,7 @@
 input example:
 
 `5 3`
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<br>
 
 output example:
 
