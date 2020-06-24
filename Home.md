@@ -19,6 +19,7 @@ output example:
 
 
 
+
 파이썬에서는 간단합니다!
 
 div와 unpacking을 이용한다면 다음과 같이 작성할 수 있어요.
