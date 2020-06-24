@@ -10,7 +10,7 @@ output example:<br>
 `print(a//b, a%b)`<br><br>
 ***
 
-**보다 파이썬답게 작성한다면?<br><br>**
+### **보다 파이썬답게 작성한다면?<br><br>**
 div: 몫과 나머지를 한 번에 구하는 함수<br>
 unpacking(*): 한 번에 묶여있던 인자들을 개별 인자로 분리<br><br><br>
 **div**와 **unpacking**을 이용해 다음과 같이 작성할 수 있어요.<br>
