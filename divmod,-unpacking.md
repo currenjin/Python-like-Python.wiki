@@ -4,7 +4,9 @@
 input example:<br>
 `5 3`<br><br>
 output example:<br>
-`1 2`<br><br><br>***
+`1 2`<br><br><br>
+***
+
 이런 상황에서 파이썬에 익숙치가 않다면 아래처럼 나머지와 몫을 따로 구할거라고 예상이 돼요.<br>
 `print(a//b, a%b)`<br>
 이런 방식으로 말이죠.<br><br><br><br><br>
