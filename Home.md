@@ -1,14 +1,15 @@
 **숫자 a, b가 주어졌을 때 'a를 b로 나눈 몫'과 'a를 b로 나눈 나머지'를 공백으로 구분해 출력해보세요!**
 
+ 
 
 input example:
 
-5 3
+`5 3`
  
 
 output example:
 
-1 2
+`1 2`
  
 
  
@@ -17,9 +18,9 @@ output example:
 
 예를들어..
 
-a = 5
-b = 3
-print(a//b, a%b)
+`a = 5`
+`b = 3`
+`print(a//b, a%b)`
 이런 방식으로 말이죠.
 
  
@@ -30,23 +31,23 @@ print(a//b, a%b)
 
 divmod와 unpacking을 이용하면 다음과 같이 작성할 수 있습니다.
 
-a = 5
-b = 3
-print( *divmod(a,b) )
+`a = 5`
+`b = 3`
+`print( *divmod(a,b) )`
  
 
 output:
 
-1 2
+`1 2`
 divmod : 몫과 나머지를 한 번에 구하는 함수
 
 unpacking(*) : 한 번에 묶여있던 인자들을 개별 인자로 분리
 
  
 
-만약 unpacking을 뜻하는 '*'을 붙이지 않는다면 결과는 아래와 같아져버려요!
+만약 unpacking을 뜻하는 '*'을 붙이지 않는다면 결과는 아래와 같아져요!
 
-(1, 2)
+`(1, 2)`
  
 
  
